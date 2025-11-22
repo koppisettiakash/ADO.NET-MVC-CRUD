@@ -1,0 +1,30 @@
+﻿
+@{
+    ViewBag.Title = "LoginCheck";
+}
+<h1>LOGIN EMPLOYEE</h1>
+@model WebApplication20.Models.LoginModel
+    @using(Html.BeginForm())
+{
+    <table>
+        <tr>
+            <td>@Html.LabelFor(e => e.UserName)</td>
+            <td>@Html.EditorFor(e => e.UserName)</td>
+            <td>@Html.ValidationMessageFor(e => e.UserName)</td>
+        </tr>
+
+        <tr>
+            <td>@Html.LabelFor(e => e.Password)</td>
+            <td>@Html.EditorFor(e => e.Password)</td>
+            <td>@Html.ValidationMessageFor(e => e.Password)</td>
+        </tr>
+
+        <tr>
+            <td>
+                <input type="submit" value="Login" />
+                <button type="button" onclick="location.href='@Url.Action("AddUser")'">SignUp</button>
+            </td>
+        </tr>
+    </table>
+}
+<span>@ViewBag.Message</span>

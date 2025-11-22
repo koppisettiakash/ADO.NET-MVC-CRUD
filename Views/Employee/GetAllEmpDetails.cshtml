@@ -1,0 +1,51 @@
+﻿@model IEnumerable<WebApplication20.Models.EmpModel>
+
+@{
+    ViewBag.Title = "GetAllEmpDetails";
+}
+
+<h2>GetAllEmpDetails</h2>
+
+<p>
+    @Html.ActionLink("Add Record", "AddEmployee")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.Display("ID")
+        </th>
+        <th>
+            @Html.Display("Employee")
+        </th>
+        <th>
+            @Html.Display("City")
+        </th>
+        <th>
+            @Html.Display("Address")
+        </th>
+        <th></th>
+    </tr>
+
+    @foreach (var s in Model)
+    {
+        <tr>
+            <td>
+                @Html.DisplayFor(e => s.EmpId)
+            </td>
+            <td>
+                @Html.DisplayFor(e => s.Name)
+            </td>
+            <td>
+                @Html.DisplayFor(e => s.City)
+            </td>
+            <td>
+                @Html.DisplayFor(e => s.Address)
+            </td>
+            <td>
+                @Html.ActionLink("Edit", "EditEmpDetails", new {  id=s.EmpId  }) |
+                @Html.ActionLink("Delete", "DeleteEmp", new {  id=s.EmpId })
+            </td>
+        </tr>
+    }
+
+</table>

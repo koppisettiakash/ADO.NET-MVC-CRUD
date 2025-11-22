@@ -1,0 +1,42 @@
+﻿
+@{
+    ViewBag.Title = "Add EMPLOYEE";
+}
+
+<h1>AddEmployee</h1>
+@model WebApplication20.Models.EmpModel
+@using (Html.BeginForm())
+{
+    <table>
+        <tr>
+            <td>@Html.LabelFor(e => e.EmpId)</td>
+            <td>@Html.EditorFor(e => e.EmpId)</td>
+            <td>@Html.ValidationMessageFor(e => e.EmpId)</td>
+        </tr>
+
+        <tr>
+            <td>@Html.LabelFor(e => e.Name)</td>
+            <td>@Html.EditorFor(e => e.Name)</td>
+            <td>@Html.ValidationMessageFor(e => e.Name)</td>
+        </tr>
+
+        <tr>
+            <td>@Html.LabelFor(e => e.City)</td>
+            <td>@Html.EditorFor(e => e.City)</td>
+            <td>@Html.ValidationMessageFor(e => e.City)</td>
+        </tr>
+
+        <tr>
+            <td>@Html.LabelFor(e => e.Address)</td>
+            <td>@Html.EditorFor(e => e.Address)</td>
+            <td>@Html.ValidationMessageFor(e => e.Address)</td>
+        </tr>
+
+        <tr>
+            <td><input type="submit" value="Save" /></td>
+        </tr>
+    </table>
+}
+
+<span>@ViewBag.Msg</span>
+            

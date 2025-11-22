@@ -1,0 +1,46 @@
+﻿
+@{
+    ViewBag.Title = "SIGN UP";
+}
+
+<h1>ADD USER</h1>
+
+@model WebApplication20.Models.RegisterModel
+@using (Html.BeginForm())
+{
+    <table>
+        <tr>
+            <td>@Html.LabelFor(e => e.UserName)</td>
+            <td>@Html.EditorFor(e => e.UserName)</td>
+            <td>@Html.ValidationMessageFor(e => e.UserName)</td>
+        </tr>
+
+        <tr>
+            <td>@Html.LabelFor(e => e.Password)</td>
+            <td>@Html.EditorFor(e => e.Password)</td>
+            <td>@Html.ValidationMessageFor(e => e.Password)</td>
+        </tr>
+
+        <tr>
+            <td>@Html.LabelFor(e => e.ConfirmPassword)</td>
+            <td>@Html.EditorFor(e => e.ConfirmPassword)</td>
+            <td>@Html.ValidationMessageFor(e => e.ConfirmPassword)</td>
+        </tr>
+
+        <tr>
+            <td>@Html.LabelFor(e => e.Email)</td>
+            <td>@Html.EditorFor(e => e.Email)</td>
+            <td>@Html.ValidationMessageFor(e => e.Email)</td>
+        </tr>
+
+        <tr>
+            <td>@Html.LabelFor(e => e.Phone)</td>
+            <td>@Html.EditorFor(e => e.Phone)</td>
+            <td>@Html.ValidationMessageFor(e => e.Phone)</td>
+        </tr>
+
+        <tr>
+            <td><input type="submit" value="Save" /></td>
+        </tr>
+    </table>
+}
